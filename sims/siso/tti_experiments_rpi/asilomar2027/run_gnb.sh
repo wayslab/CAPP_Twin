@@ -1,0 +1,6 @@
+#!/bin/bash
+cd /opt/tt-ran/tt/cmake_targets/ran_build/build/
+#./nr-softmodem -O /opt/tt-ran/tt/targets/PROJECTS/GENERIC-NR-5GC/CONF/gnb.sa.band78.fr1.106PRB.usrpb210.conf --rfsim -E  --TAP 1 --TTI 1 --SNR 1 --MCS 1 --CQI 1 --TPT 1 >gnb.log 2>&1 &
+./nr-softmodem -O /opt/tt-ran/tt/targets/PROJECTS/GENERIC-NR-5GC/CONF/gnb.sa.band78.fr1.106PRB.usrpb210.conf --rfsim -E --SNR 1 --MCS 1 --CQI 1 --TPT 1 >gnb.log 2>&1 &
+pid=$!
+echo $pid > pid.txt

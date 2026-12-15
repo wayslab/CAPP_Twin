@@ -1,0 +1,111 @@
+{
+ "pair": "pair_5",
+ "category": "north-north",
+ "scenario": {
+  "scene": "AI53_017 (interior door open)",
+  "tx_position_m": [
+   10.4,
+   -9.9,
+   1.8
+  ],
+  "frequency_hz": 3500000000.0,
+  "tx_antenna": "vertical half-wave dipole, V-pol",
+  "tx_power_dbm": 20.0,
+  "rx_height_m": 0.3,
+  "rx_antenna_in_solver": "isotropic (0 dBi)",
+  "glass_thickness_per_face_m": 0.005,
+  "solver": {
+   "name": "Sionna RT PathSolver",
+   "version": "2.0.1",
+   "max_depth": 8,
+   "runs": 64,
+   "samples_per_run": 1000000,
+   "los": true,
+   "specular": true,
+   "refraction": true,
+   "diffuse": false,
+   "diffraction": false,
+   "rss": "incoherent sum of all path powers + 20 dBm"
+  },
+  "robot": {
+   "radius_m": 0.2,
+   "body_height_band_m": [
+    0.02,
+    0.35
+   ],
+   "drives_under_tables": true
+  },
+  "cliff_rss_dbm": -73.15
+ },
+ "start_m": [
+  2.33,
+  1.29
+ ],
+ "goal_m": [
+  -6.67,
+  -2.81
+ ],
+ "straight_line_m": 9.89,
+ "routes": [
+  {
+   "route": "r0",
+   "source": "shortest",
+   "length_m": 11.19,
+   "stretch": 0.989,
+   "points": 561,
+   "under_overhead_m": 0.02,
+   "gt_min_rss_dbm": -77.39,
+   "gt_mean_rss_dbm": -56.59,
+   "gt_median_rss_dbm": -62.02,
+   "gt_pts_below_cliff": 22
+  },
+  {
+   "route": "r1",
+   "source": "via-node",
+   "length_m": 11.93,
+   "stretch": 1.055,
+   "points": 598,
+   "under_overhead_m": 1.38,
+   "gt_min_rss_dbm": -75.6,
+   "gt_mean_rss_dbm": -55.02,
+   "gt_median_rss_dbm": -58.54,
+   "gt_pts_below_cliff": 7
+  },
+  {
+   "route": "r2",
+   "source": "via-node",
+   "length_m": 12.06,
+   "stretch": 1.066,
+   "points": 605,
+   "under_overhead_m": 1.62,
+   "gt_min_rss_dbm": -71.28,
+   "gt_mean_rss_dbm": -56.35,
+   "gt_median_rss_dbm": -61.36,
+   "gt_pts_below_cliff": 0
+  },
+  {
+   "route": "r3",
+   "source": "via-node",
+   "length_m": 13.1,
+   "stretch": 1.158,
+   "points": 657,
+   "under_overhead_m": 0.0,
+   "gt_min_rss_dbm": -84.93,
+   "gt_mean_rss_dbm": -60.38,
+   "gt_median_rss_dbm": -63.58,
+   "gt_pts_below_cliff": 25
+  },
+  {
+   "route": "r4",
+   "source": "via-node",
+   "length_m": 14.32,
+   "stretch": 1.266,
+   "points": 717,
+   "under_overhead_m": 0.0,
+   "gt_min_rss_dbm": -75.25,
+   "gt_mean_rss_dbm": -52.72,
+   "gt_median_rss_dbm": -55.99,
+   "gt_pts_below_cliff": 6
+  }
+ ]
+}

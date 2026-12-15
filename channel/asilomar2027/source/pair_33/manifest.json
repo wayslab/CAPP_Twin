@@ -1,0 +1,87 @@
+{
+ "pair": "pair_33",
+ "category": "north-south",
+ "scenario": {
+  "scene": "AI53_017 (interior door open)",
+  "tx_position_m": [
+   10.4,
+   -9.9,
+   1.8
+  ],
+  "frequency_hz": 3500000000.0,
+  "tx_antenna": "vertical half-wave dipole, V-pol",
+  "tx_power_dbm": 20.0,
+  "rx_height_m": 0.3,
+  "rx_antenna_in_solver": "isotropic (0 dBi)",
+  "glass_thickness_per_face_m": 0.005,
+  "solver": {
+   "name": "Sionna RT PathSolver",
+   "version": "2.0.1",
+   "max_depth": 8,
+   "runs": 64,
+   "samples_per_run": 1000000,
+   "los": true,
+   "specular": true,
+   "refraction": true,
+   "diffuse": false,
+   "diffraction": false,
+   "rss": "incoherent sum of all path powers + 20 dBm"
+  },
+  "robot": {
+   "radius_m": 0.2,
+   "body_height_band_m": [
+    0.02,
+    0.35
+   ],
+   "drives_under_tables": true
+  },
+  "cliff_rss_dbm": -73.15
+ },
+ "start_m": [
+  -4.09,
+  -2.78
+ ],
+ "goal_m": [
+  7.21,
+  -10.43
+ ],
+ "straight_line_m": 13.65,
+ "routes": [
+  {
+   "route": "r0",
+   "source": "shortest",
+   "length_m": 16.72,
+   "stretch": 0.988,
+   "points": 837,
+   "under_overhead_m": 0.0,
+   "gt_min_rss_dbm": -75.39,
+   "gt_mean_rss_dbm": -36.98,
+   "gt_median_rss_dbm": -40.94,
+   "gt_pts_below_cliff": 6
+  },
+  {
+   "route": "r1",
+   "source": "via-node",
+   "length_m": 21.07,
+   "stretch": 1.244,
+   "points": 1055,
+   "under_overhead_m": 0.64,
+   "gt_min_rss_dbm": -75.39,
+   "gt_mean_rss_dbm": -37.5,
+   "gt_median_rss_dbm": -40.47,
+   "gt_pts_below_cliff": 6
+  },
+  {
+   "route": "r2",
+   "source": "via-node",
+   "length_m": 24.32,
+   "stretch": 1.437,
+   "points": 1218,
+   "under_overhead_m": 1.7,
+   "gt_min_rss_dbm": -76.07,
+   "gt_mean_rss_dbm": -38.62,
+   "gt_median_rss_dbm": -45.56,
+   "gt_pts_below_cliff": 19
+  }
+ ]
+}

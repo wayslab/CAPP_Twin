@@ -1,0 +1,147 @@
+{
+ "pair": "pair_28",
+ "category": "north-south",
+ "scenario": {
+  "scene": "AI53_017 (interior door open)",
+  "tx_position_m": [
+   10.4,
+   -9.9,
+   1.8
+  ],
+  "frequency_hz": 3500000000.0,
+  "tx_antenna": "vertical half-wave dipole, V-pol",
+  "tx_power_dbm": 20.0,
+  "rx_height_m": 0.3,
+  "rx_antenna_in_solver": "isotropic (0 dBi)",
+  "glass_thickness_per_face_m": 0.005,
+  "solver": {
+   "name": "Sionna RT PathSolver",
+   "version": "2.0.1",
+   "max_depth": 8,
+   "runs": 64,
+   "samples_per_run": 1000000,
+   "los": true,
+   "specular": true,
+   "refraction": true,
+   "diffuse": false,
+   "diffraction": false,
+   "rss": "incoherent sum of all path powers + 20 dBm"
+  },
+  "robot": {
+   "radius_m": 0.2,
+   "body_height_band_m": [
+    0.02,
+    0.35
+   ],
+   "drives_under_tables": true
+  },
+  "cliff_rss_dbm": -73.15
+ },
+ "start_m": [
+  -6.37,
+  1.29
+ ],
+ "goal_m": [
+  -9.27,
+  -8.61
+ ],
+ "straight_line_m": 10.32,
+ "routes": [
+  {
+   "route": "r0",
+   "source": "shortest",
+   "length_m": 20.86,
+   "stretch": 1.039,
+   "points": 1045,
+   "under_overhead_m": 0.0,
+   "gt_min_rss_dbm": -84.93,
+   "gt_mean_rss_dbm": -49.77,
+   "gt_median_rss_dbm": -50.52,
+   "gt_pts_below_cliff": 17
+  },
+  {
+   "route": "r1",
+   "source": "via-node",
+   "length_m": 21.01,
+   "stretch": 1.047,
+   "points": 1053,
+   "under_overhead_m": 1.76,
+   "gt_min_rss_dbm": -74.68,
+   "gt_mean_rss_dbm": -50.14,
+   "gt_median_rss_dbm": -51.97,
+   "gt_pts_below_cliff": 8
+  },
+  {
+   "route": "r2",
+   "source": "via-node",
+   "length_m": 21.21,
+   "stretch": 1.057,
+   "points": 1063,
+   "under_overhead_m": 1.38,
+   "gt_min_rss_dbm": -77.62,
+   "gt_mean_rss_dbm": -49.61,
+   "gt_median_rss_dbm": -50.0,
+   "gt_pts_below_cliff": 20
+  },
+  {
+   "route": "r3",
+   "source": "via-node",
+   "length_m": 22.82,
+   "stretch": 1.137,
+   "points": 1143,
+   "under_overhead_m": 1.4,
+   "gt_min_rss_dbm": -74.31,
+   "gt_mean_rss_dbm": -50.57,
+   "gt_median_rss_dbm": -54.53,
+   "gt_pts_below_cliff": 12
+  },
+  {
+   "route": "r4",
+   "source": "via-node",
+   "length_m": 24.86,
+   "stretch": 1.238,
+   "points": 1245,
+   "under_overhead_m": 0.62,
+   "gt_min_rss_dbm": -84.93,
+   "gt_mean_rss_dbm": -48.28,
+   "gt_median_rss_dbm": -48.43,
+   "gt_pts_below_cliff": 16
+  },
+  {
+   "route": "r5",
+   "source": "splice",
+   "length_m": 24.98,
+   "stretch": 1.244,
+   "points": 1251,
+   "under_overhead_m": 2.38,
+   "gt_min_rss_dbm": -74.68,
+   "gt_mean_rss_dbm": -48.53,
+   "gt_median_rss_dbm": -48.53,
+   "gt_pts_below_cliff": 8
+  },
+  {
+   "route": "r6",
+   "source": "splice",
+   "length_m": 25.67,
+   "stretch": 1.278,
+   "points": 1286,
+   "under_overhead_m": 2.02,
+   "gt_min_rss_dbm": -77.61,
+   "gt_mean_rss_dbm": -48.24,
+   "gt_median_rss_dbm": -48.51,
+   "gt_pts_below_cliff": 22
+  },
+  {
+   "route": "r7",
+   "source": "splice",
+   "length_m": 26.87,
+   "stretch": 1.338,
+   "points": 1346,
+   "under_overhead_m": 2.08,
+   "gt_min_rss_dbm": -74.68,
+   "gt_mean_rss_dbm": -48.84,
+   "gt_median_rss_dbm": -50.11,
+   "gt_pts_below_cliff": 8
+  }
+ ]
+}

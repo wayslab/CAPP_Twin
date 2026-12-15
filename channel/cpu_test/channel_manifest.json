@@ -1,0 +1,53 @@
+{
+ "anchor_db": 38.0,
+ "warm_rows": 98000,
+ "warmup_tap": 0.707946,
+ "coverage_tti": 193600,
+ "rows": 442000,
+ "rows_per_tti": 1.25,
+ "segments": {
+  "warmup": {
+   "first_row": 0,
+   "rows": 98000,
+   "start_db": 35,
+   "end_db": 35,
+   "first_tti": 0,
+   "last_tti": 78400
+  },
+  "descent": {
+   "first_row": 98000,
+   "rows": 12000,
+   "start_db": 35,
+   "end_db": 10,
+   "first_tti": 78400,
+   "last_tti": 88000
+  },
+  "low": {
+   "first_row": 110000,
+   "rows": 8000,
+   "start_db": 10,
+   "end_db": 10,
+   "first_tti": 88000,
+   "last_tti": 94400
+  },
+  "ramp": {
+   "first_row": 118000,
+   "rows": 104000,
+   "start_db": 10,
+   "end_db": 36,
+   "first_tti": 94400,
+   "last_tti": 177600
+  },
+  "high": {
+   "first_row": 222000,
+   "rows": 20000,
+   "start_db": 36,
+   "end_db": 36,
+   "first_tti": 177600,
+   "last_tti": 193600
+  }
+ },
+ "files": {
+  "cpu_ramp": "channel_cpu_ramp.txt"
+ }
+}

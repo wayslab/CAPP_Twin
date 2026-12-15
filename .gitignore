@@ -1,0 +1,58 @@
+# vim swp
+*.swp
+
+# log and exec file
+cmake_targets/log/
+cmake_targets/*/build/
+cmake_targets/ran_build/
+log/
+lte_build_oai/
+build*
+
+# IDE files
+.vscode
+.cproject
+.project
+.settings
+
+# Tags for vim/global
+GPATH
+GRTAGS
+GTAGS
+tags
+
+# Package conffiles
+
+tools/packages/oai-lte/conffiles
+tools/packages/oai-nr/conffiles
+tools/packages/liboai-common/conffiles
+tools/packages/liboai-usrp/conffiles
+
+
+# others
+nfapi_nr_interface_scf
+*.log
+*.out
+CMakeUserPresets.json
+
+# TinyTwin runtime artifacts: gNB metric logs and the staged channel taps.
+# (Generated channel traces elsewhere under channel/ ARE meant to be tracked,
+# per Tiny_Twin convention.)
+logs/*.txt
+logs/*.log
+channel/channel_real.txt
+channel/channel_imag.txt
+
+# CAPP_Twin: files written while running (see sims/siso/tti_experiments_rpi/asilomar2027/README.md)
+channel/channel_real_2.txt
+channel/channel_imag_2.txt
+logs_gnb/
+logs_ue/
+.venv/
+__pycache__/
+*.pyc
+sims/siso/tti_experiments_rpi/asilomar2027/docker-compose.yaml
+sims/siso/tti_experiments/edgeric-v2/muApp_tt/policy.log
+!sims/siso/tti_experiments_rpi/asilomar2027/build_oai.sh
+!sims/siso/tti_experiments_rpi/build.sh
+!sims/siso/tti_experiments/build.sh

@@ -1,0 +1,69 @@
+{
+ "anchor_db": 38.0,
+ "warm_rows": 98000,
+ "warmup_tap": 0.707946,
+ "coverage_tti": 193600,
+ "rows": 442000,
+ "rows_per_tti": 1.25,
+ "segments": {
+  "warmup": {
+   "first_row": 0,
+   "rows": 98000,
+   "start_db": 35,
+   "end_db": 35,
+   "first_tti": 0,
+   "last_tti": 78400
+  },
+  "descent": {
+   "first_row": 98000,
+   "rows": 12000,
+   "start_db": 35,
+   "end_db": 15,
+   "first_tti": 78400,
+   "last_tti": 88000
+  },
+  "before": {
+   "first_row": 110000,
+   "rows": 30000,
+   "start_db": 15,
+   "end_db": 15,
+   "first_tti": 88000,
+   "last_tti": 112000
+  },
+  "fade_down": {
+   "first_row": 140000,
+   "rows": 1000,
+   "start_db": 15,
+   "end_db": -10,
+   "first_tti": 112000,
+   "last_tti": 112800
+  },
+  "fade": {
+   "first_row": 141000,
+   "rows": 10000,
+   "start_db": -10,
+   "end_db": -10,
+   "first_tti": 112800,
+   "last_tti": 120800
+  },
+  "fade_up": {
+   "first_row": 151000,
+   "rows": 1000,
+   "start_db": -10,
+   "end_db": 15,
+   "first_tti": 120800,
+   "last_tti": 121600
+  },
+  "after": {
+   "first_row": 152000,
+   "rows": 90000,
+   "start_db": 15,
+   "end_db": 15,
+   "first_tti": 121600,
+   "last_tti": 193600
+  }
+ },
+ "files": {
+  "agc_fade": "channel_agc_fade.txt"
+ }
+}

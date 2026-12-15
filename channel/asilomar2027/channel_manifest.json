@@ -1,0 +1,1940 @@
+{
+ "PG_REF": -59.51,
+ "anchor_db": 38.0,
+ "tap_cap": 1.0,
+ "row_s": 0.0005,
+ "rows_per_point": 200,
+ "warmup_db": 35.01899902665704,
+ "warmup_tap": 0.709496,
+ "t_warm_s": 49.0,
+ "warm_rows": 98000,
+ "ramp_s": 6.0,
+ "ramp_rows": 12000,
+ "hold_s": 20.0,
+ "hold_rows": 40000,
+ "cover_margin_rows": 20000,
+ "tail_rows": 120000,
+ "motion_start_row": 110000,
+ "motion_start_s": 55.0,
+ "ue2_db": 20,
+ "pairs": {
+  "pair_1": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_1_r0.txt",
+     "points": 511,
+     "motion_s": 51.1,
+     "rows": 427000,
+     "min_snr": 7.969999999999992,
+     "max_snr": 30.478999999999992,
+     "mean_snr_db": 20.680070450097848,
+     "mean_snr_linear_db": 24.091794693322353,
+     "min_at_s": 27.1,
+     "first_snr": 29.192,
+     "last_snr": 16.808
+    },
+    "r1": {
+     "file": "channel_gt_pair_1_r1.txt",
+     "points": 645,
+     "motion_s": 64.5,
+     "rows": 427000,
+     "min_snr": 0.259999999999998,
+     "max_snr": 29.767999999999994,
+     "mean_snr_db": 19.953913178294574,
+     "mean_snr_linear_db": 24.65938758469996,
+     "min_at_s": 43.6,
+     "first_snr": 29.192,
+     "last_snr": 16.808
+    },
+    "r2": {
+     "file": "channel_gt_pair_1_r2.txt",
+     "points": 685,
+     "motion_s": 68.5,
+     "rows": 427000,
+     "min_snr": 6.056999999999995,
+     "max_snr": 29.764999999999993,
+     "mean_snr_db": 22.425373722627732,
+     "mean_snr_linear_db": 25.42213958418789,
+     "min_at_s": 45.9,
+     "first_snr": 29.192,
+     "last_snr": 16.808
+    }
+   },
+   "longest_pts": 685,
+   "window_rows": 177000,
+   "window_s": 88.5,
+   "coverage_tti": 307000,
+   "total_rows": 427000
+  },
+  "pair_2": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_2_r0.txt",
+     "points": 847,
+     "motion_s": 84.7,
+     "rows": 543200,
+     "min_snr": 6.887999999999998,
+     "max_snr": 33.50899999999999,
+     "mean_snr_db": 25.2400507674144,
+     "mean_snr_linear_db": 27.960894056776215,
+     "min_at_s": 1.2,
+     "first_snr": 21.522,
+     "last_snr": 24.443999999999996
+    },
+    "r1": {
+     "file": "channel_gt_pair_2_r1.txt",
+     "points": 1035,
+     "motion_s": 103.5,
+     "rows": 543200,
+     "min_snr": 6.887999999999998,
+     "max_snr": 34.333,
+     "mean_snr_db": 26.977629951690822,
+     "mean_snr_linear_db": 29.60840087173853,
+     "min_at_s": 1.2,
+     "first_snr": 21.522,
+     "last_snr": 24.443999999999996
+    },
+    "r2": {
+     "file": "channel_gt_pair_2_r2.txt",
+     "points": 1148,
+     "motion_s": 114.8,
+     "rows": 543200,
+     "min_snr": 9.862999999999992,
+     "max_snr": 33.410999999999994,
+     "mean_snr_db": 25.796854529616724,
+     "mean_snr_linear_db": 27.906599789816177,
+     "min_at_s": 50.800000000000004,
+     "first_snr": 21.522,
+     "last_snr": 24.443999999999996
+    },
+    "r3": {
+     "file": "channel_gt_pair_2_r3.txt",
+     "points": 1184,
+     "motion_s": 118.4,
+     "rows": 543200,
+     "min_snr": 6.887999999999998,
+     "max_snr": 37.647999999999996,
+     "mean_snr_db": 28.467536317567564,
+     "mean_snr_linear_db": 31.353780749627234,
+     "min_at_s": 1.2,
+     "first_snr": 21.522,
+     "last_snr": 24.443999999999996
+    },
+    "r4": {
+     "file": "channel_gt_pair_2_r4.txt",
+     "points": 1266,
+     "motion_s": 126.60000000000001,
+     "rows": 543200,
+     "min_snr": 10.585,
+     "max_snr": 33.306000000000004,
+     "mean_snr_db": 24.575958925750392,
+     "mean_snr_linear_db": 27.51538784738139,
+     "min_at_s": 43.7,
+     "first_snr": 21.522,
+     "last_snr": 24.443999999999996
+    }
+   },
+   "longest_pts": 1266,
+   "window_rows": 293200,
+   "window_s": 146.6,
+   "coverage_tti": 423200,
+   "total_rows": 543200
+  },
+  "pair_3": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_3_r0.txt",
+     "points": 794,
+     "motion_s": 79.4,
+     "rows": 455200,
+     "min_snr": 26.749999999999993,
+     "max_snr": 37.384,
+     "mean_snr_db": 32.08098614609572,
+     "mean_snr_linear_db": 33.161883824856375,
+     "min_at_s": 2.2,
+     "first_snr": 27.315000000000005,
+     "last_snr": 35.007
+    },
+    "r1": {
+     "file": "channel_gt_pair_3_r1.txt",
+     "points": 826,
+     "motion_s": 82.60000000000001,
+     "rows": 455200,
+     "min_snr": 18.452999999999996,
+     "max_snr": 38.0,
+     "mean_snr_db": 30.87818886198547,
+     "mean_snr_linear_db": 32.374261541856356,
+     "min_at_s": 42.4,
+     "first_snr": 27.315000000000005,
+     "last_snr": 35.007
+    }
+   },
+   "longest_pts": 826,
+   "window_rows": 205200,
+   "window_s": 102.60000000000001,
+   "coverage_tti": 335200,
+   "total_rows": 455200
+  },
+  "pair_21": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_21_r0.txt",
+     "points": 829,
+     "motion_s": 82.9,
+     "rows": 499400,
+     "min_snr": 0.09499999999999176,
+     "max_snr": 38.0,
+     "mean_snr_db": 30.38231363088058,
+     "mean_snr_linear_db": 34.41901673274893,
+     "min_at_s": 7.0,
+     "first_snr": 9.833999999999996,
+     "last_snr": 38.0
+    },
+    "r1": {
+     "file": "channel_gt_pair_21_r1.txt",
+     "points": 776,
+     "motion_s": 77.60000000000001,
+     "rows": 499400,
+     "min_snr": 8.065000000000005,
+     "max_snr": 38.0,
+     "mean_snr_db": 29.304564432989693,
+     "mean_snr_linear_db": 34.47505022609105,
+     "min_at_s": 0.4,
+     "first_snr": 9.833999999999996,
+     "last_snr": 38.0
+    },
+    "r2": {
+     "file": "channel_gt_pair_21_r2.txt",
+     "points": 859,
+     "motion_s": 85.9,
+     "rows": 499400,
+     "min_snr": 7.404999999999994,
+     "max_snr": 38.0,
+     "mean_snr_db": 27.88736204889406,
+     "mean_snr_linear_db": 33.987468247981475,
+     "min_at_s": 0.4,
+     "first_snr": 9.833999999999996,
+     "last_snr": 38.0
+    },
+    "r3": {
+     "file": "channel_gt_pair_21_r3.txt",
+     "points": 1047,
+     "motion_s": 104.7,
+     "rows": 499400,
+     "min_snr": 0.09599999999999653,
+     "max_snr": 38.0,
+     "mean_snr_db": 31.332093600764086,
+     "mean_snr_linear_db": 34.92371415940799,
+     "min_at_s": 7.1000000000000005,
+     "first_snr": 9.833999999999996,
+     "last_snr": 38.0
+    }
+   },
+   "longest_pts": 1047,
+   "window_rows": 249400,
+   "window_s": 124.7,
+   "coverage_tti": 379400,
+   "total_rows": 499400
+  },
+  "pair_5": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_5_r0.txt",
+     "points": 561,
+     "motion_s": 56.1,
+     "rows": 433400,
+     "min_snr": 0.12299999999999756,
+     "max_snr": 29.692,
+     "mean_snr_db": 16.708866310160424,
+     "mean_snr_linear_db": 20.919969033288872,
+     "min_at_s": 27.6,
+     "first_snr": 29.037,
+     "last_snr": 15.603000000000002
+    },
+    "r1": {
+     "file": "channel_gt_pair_5_r1.txt",
+     "points": 598,
+     "motion_s": 59.800000000000004,
+     "rows": 433400,
+     "min_snr": 1.9059999999999988,
+     "max_snr": 29.692,
+     "mean_snr_db": 19.285297658862874,
+     "mean_snr_linear_db": 22.492116014619455,
+     "min_at_s": 46.6,
+     "first_snr": 29.037,
+     "last_snr": 15.603000000000002
+    },
+    "r2": {
+     "file": "channel_gt_pair_5_r2.txt",
+     "points": 605,
+     "motion_s": 60.5,
+     "rows": 433400,
+     "min_snr": 6.225999999999992,
+     "max_snr": 29.692,
+     "mean_snr_db": 17.779196694214875,
+     "mean_snr_linear_db": 21.164227607224593,
+     "min_at_s": 48.300000000000004,
+     "first_snr": 29.037,
+     "last_snr": 15.603000000000002
+    },
+    "r3": {
+     "file": "channel_gt_pair_5_r3.txt",
+     "points": 657,
+     "motion_s": 65.7,
+     "rows": 433400,
+     "min_snr": -7.423000000000009,
+     "max_snr": 29.692,
+     "mean_snr_db": 13.673710806697105,
+     "mean_snr_linear_db": 17.1293596044448,
+     "min_at_s": 53.6,
+     "first_snr": 29.037,
+     "last_snr": 15.603000000000002
+    },
+    "r4": {
+     "file": "channel_gt_pair_5_r4.txt",
+     "points": 717,
+     "motion_s": 71.7,
+     "rows": 433400,
+     "min_snr": 2.256999999999998,
+     "max_snr": 31.469,
+     "mean_snr_db": 21.039644351464435,
+     "mean_snr_linear_db": 24.785989908362332,
+     "min_at_s": 58.1,
+     "first_snr": 29.037,
+     "last_snr": 15.603000000000002
+    }
+   },
+   "longest_pts": 717,
+   "window_rows": 183400,
+   "window_s": 91.7,
+   "coverage_tti": 313400,
+   "total_rows": 433400
+  },
+  "pair_6": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_6_r0.txt",
+     "points": 771,
+     "motion_s": 77.10000000000001,
+     "rows": 490400,
+     "min_snr": 9.618000000000002,
+     "max_snr": 33.50899999999999,
+     "mean_snr_db": 25.413856031128404,
+     "mean_snr_linear_db": 28.13722586318955,
+     "min_at_s": 20.900000000000002,
+     "first_snr": 21.96399999999999,
+     "last_snr": 26.737999999999992
+    },
+    "r1": {
+     "file": "channel_gt_pair_6_r1.txt",
+     "points": 874,
+     "motion_s": 87.4,
+     "rows": 490400,
+     "min_snr": 10.280999999999999,
+     "max_snr": 32.779,
+     "mean_snr_db": 23.796099542334094,
+     "mean_snr_linear_db": 27.584693773167047,
+     "min_at_s": 32.2,
+     "first_snr": 21.96399999999999,
+     "last_snr": 26.737999999999992
+    },
+    "r2": {
+     "file": "channel_gt_pair_6_r2.txt",
+     "points": 964,
+     "motion_s": 96.4,
+     "rows": 490400,
+     "min_snr": 11.312999999999995,
+     "max_snr": 34.333999999999996,
+     "mean_snr_db": 27.19971161825726,
+     "mean_snr_linear_db": 29.794358795754803,
+     "min_at_s": 23.5,
+     "first_snr": 21.96399999999999,
+     "last_snr": 26.737999999999992
+    },
+    "r3": {
+     "file": "channel_gt_pair_6_r3.txt",
+     "points": 953,
+     "motion_s": 95.3,
+     "rows": 490400,
+     "min_snr": 0.6540000000000035,
+     "max_snr": 33.38699999999999,
+     "mean_snr_db": 23.86624973767051,
+     "mean_snr_linear_db": 27.78893073072392,
+     "min_at_s": 20.6,
+     "first_snr": 21.96399999999999,
+     "last_snr": 26.737999999999992
+    },
+    "r4": {
+     "file": "channel_gt_pair_6_r4.txt",
+     "points": 1002,
+     "motion_s": 100.2,
+     "rows": 490400,
+     "min_snr": 12.687000000000005,
+     "max_snr": 33.409,
+     "mean_snr_db": 26.063273453093814,
+     "mean_snr_linear_db": 28.102471121777093,
+     "min_at_s": 46.1,
+     "first_snr": 21.96399999999999,
+     "last_snr": 26.737999999999992
+    }
+   },
+   "longest_pts": 1002,
+   "window_rows": 240400,
+   "window_s": 120.2,
+   "coverage_tti": 370400,
+   "total_rows": 490400
+  },
+  "pair_22": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_22_r0.txt",
+     "points": 735,
+     "motion_s": 73.5,
+     "rows": 476000,
+     "min_snr": 24.630000000000003,
+     "max_snr": 38.0,
+     "mean_snr_db": 34.34569659863946,
+     "mean_snr_linear_db": 35.91109366318501,
+     "min_at_s": 68.5,
+     "first_snr": 38.0,
+     "last_snr": 29.454
+    },
+    "r1": {
+     "file": "channel_gt_pair_22_r1.txt",
+     "points": 888,
+     "motion_s": 88.8,
+     "rows": 476000,
+     "min_snr": 20.199999999999996,
+     "max_snr": 38.0,
+     "mean_snr_db": 35.013192567567565,
+     "mean_snr_linear_db": 36.217011497805906,
+     "min_at_s": 84.4,
+     "first_snr": 38.0,
+     "last_snr": 29.454
+    },
+    "r2": {
+     "file": "channel_gt_pair_22_r2.txt",
+     "points": 930,
+     "motion_s": 93.0,
+     "rows": 476000,
+     "min_snr": 23.782999999999994,
+     "max_snr": 38.0,
+     "mean_snr_db": 35.420093548387094,
+     "mean_snr_linear_db": 36.2171115999753,
+     "min_at_s": 88.9,
+     "first_snr": 38.0,
+     "last_snr": 29.454
+    }
+   },
+   "longest_pts": 930,
+   "window_rows": 226000,
+   "window_s": 113.0,
+   "coverage_tti": 356000,
+   "total_rows": 476000
+  },
+  "pair_9": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_9_r0.txt",
+     "points": 587,
+     "motion_s": 58.7,
+     "rows": 410200,
+     "min_snr": 7.949999999999996,
+     "max_snr": 30.404000000000003,
+     "mean_snr_db": 23.129495741056218,
+     "mean_snr_linear_db": 25.71000715080895,
+     "min_at_s": 38.6,
+     "first_snr": 28.306999999999995,
+     "last_snr": 19.342999999999996
+    },
+    "r1": {
+     "file": "channel_gt_pair_9_r1.txt",
+     "points": 552,
+     "motion_s": 55.2,
+     "rows": 410200,
+     "min_snr": 0.4619999999999962,
+     "max_snr": 29.68,
+     "mean_snr_db": 19.666295289855068,
+     "mean_snr_linear_db": 24.375752173368642,
+     "min_at_s": 39.2,
+     "first_snr": 28.306999999999995,
+     "last_snr": 19.342999999999996
+    },
+    "r2": {
+     "file": "channel_gt_pair_9_r2.txt",
+     "points": 598,
+     "motion_s": 59.800000000000004,
+     "rows": 410200,
+     "min_snr": 10.336999999999996,
+     "max_snr": 29.68,
+     "mean_snr_db": 21.28005016722408,
+     "mean_snr_linear_db": 24.717011710248645,
+     "min_at_s": 46.7,
+     "first_snr": 28.306999999999995,
+     "last_snr": 19.342999999999996
+    },
+    "r3": {
+     "file": "channel_gt_pair_9_r3.txt",
+     "points": 601,
+     "motion_s": 60.1,
+     "rows": 410200,
+     "min_snr": 8.109999999999992,
+     "max_snr": 29.880999999999993,
+     "mean_snr_db": 22.993782029950083,
+     "mean_snr_linear_db": 25.383321202271883,
+     "min_at_s": 41.5,
+     "first_snr": 28.306999999999995,
+     "last_snr": 19.342999999999996
+    }
+   },
+   "longest_pts": 601,
+   "window_rows": 160200,
+   "window_s": 80.10000000000001,
+   "coverage_tti": 290200,
+   "total_rows": 410200
+  },
+  "pair_24": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_24_r0.txt",
+     "points": 540,
+     "motion_s": 54.0,
+     "rows": 430400,
+     "min_snr": 12.374999999999993,
+     "max_snr": 33.466,
+     "mean_snr_db": 24.85559259259259,
+     "mean_snr_linear_db": 28.416058725976686,
+     "min_at_s": 27.2,
+     "first_snr": 22.951,
+     "last_snr": 24.884999999999998
+    },
+    "r1": {
+     "file": "channel_gt_pair_24_r1.txt",
+     "points": 652,
+     "motion_s": 65.2,
+     "rows": 430400,
+     "min_snr": 12.809999999999995,
+     "max_snr": 38.0,
+     "mean_snr_db": 27.735015337423313,
+     "mean_snr_linear_db": 32.07308262178187,
+     "min_at_s": 22.2,
+     "first_snr": 22.951,
+     "last_snr": 24.884999999999998
+    },
+    "r2": {
+     "file": "channel_gt_pair_24_r2.txt",
+     "points": 702,
+     "motion_s": 70.2,
+     "rows": 430400,
+     "min_snr": 10.264000000000003,
+     "max_snr": 34.669999999999995,
+     "mean_snr_db": 25.183803418803418,
+     "mean_snr_linear_db": 28.32135609102748,
+     "min_at_s": 40.300000000000004,
+     "first_snr": 22.951,
+     "last_snr": 24.884999999999998
+    }
+   },
+   "longest_pts": 702,
+   "window_rows": 180400,
+   "window_s": 90.2,
+   "coverage_tti": 310400,
+   "total_rows": 430400
+  },
+  "pair_11": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_11_r0.txt",
+     "points": 1065,
+     "motion_s": 106.5,
+     "rows": 518800,
+     "min_snr": 18.21999999999999,
+     "max_snr": 38.0,
+     "mean_snr_db": 32.49348544600939,
+     "mean_snr_linear_db": 34.31765016252313,
+     "min_at_s": 43.5,
+     "first_snr": 25.912,
+     "last_snr": 38.0
+    },
+    "r1": {
+     "file": "channel_gt_pair_11_r1.txt",
+     "points": 1144,
+     "motion_s": 114.4,
+     "rows": 518800,
+     "min_snr": 23.898999999999994,
+     "max_snr": 38.0,
+     "mean_snr_db": 33.9283513986014,
+     "mean_snr_linear_db": 35.21989898568394,
+     "min_at_s": 0.5,
+     "first_snr": 25.912,
+     "last_snr": 38.0
+    }
+   },
+   "longest_pts": 1144,
+   "window_rows": 268800,
+   "window_s": 134.4,
+   "coverage_tti": 398800,
+   "total_rows": 518800
+  },
+  "pair_25": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_25_r0.txt",
+     "points": 699,
+     "motion_s": 69.9,
+     "rows": 458600,
+     "min_snr": 12.588000000000001,
+     "max_snr": 33.721,
+     "mean_snr_db": 25.194519313304717,
+     "mean_snr_linear_db": 27.66924273611064,
+     "min_at_s": 33.1,
+     "first_snr": 28.446000000000005,
+     "last_snr": 27.106
+    },
+    "r1": {
+     "file": "channel_gt_pair_25_r1.txt",
+     "points": 666,
+     "motion_s": 66.6,
+     "rows": 458600,
+     "min_snr": 12.475999999999992,
+     "max_snr": 34.303,
+     "mean_snr_db": 25.951716216216212,
+     "mean_snr_linear_db": 28.94706916763509,
+     "min_at_s": 34.5,
+     "first_snr": 28.446000000000005,
+     "last_snr": 27.106
+    },
+    "r2": {
+     "file": "channel_gt_pair_25_r2.txt",
+     "points": 706,
+     "motion_s": 70.60000000000001,
+     "rows": 458600,
+     "min_snr": 9.305,
+     "max_snr": 34.376,
+     "mean_snr_db": 25.345633144475922,
+     "mean_snr_linear_db": 28.672044679756144,
+     "min_at_s": 36.1,
+     "first_snr": 28.446000000000005,
+     "last_snr": 27.106
+    },
+    "r3": {
+     "file": "channel_gt_pair_25_r3.txt",
+     "points": 730,
+     "motion_s": 73.0,
+     "rows": 458600,
+     "min_snr": 9.943999999999996,
+     "max_snr": 33.273999999999994,
+     "mean_snr_db": 24.669839726027398,
+     "mean_snr_linear_db": 27.405578647570273,
+     "min_at_s": 35.1,
+     "first_snr": 28.446000000000005,
+     "last_snr": 27.106
+    },
+    "r4": {
+     "file": "channel_gt_pair_25_r4.txt",
+     "points": 843,
+     "motion_s": 84.3,
+     "rows": 458600,
+     "min_snr": 10.207,
+     "max_snr": 33.729,
+     "mean_snr_db": 23.04985883748517,
+     "mean_snr_linear_db": 26.867093461532487,
+     "min_at_s": 47.0,
+     "first_snr": 28.446000000000005,
+     "last_snr": 27.106
+    },
+    "r5": {
+     "file": "channel_gt_pair_25_r5.txt",
+     "points": 837,
+     "motion_s": 83.7,
+     "rows": 458600,
+     "min_snr": 10.957,
+     "max_snr": 38.0,
+     "mean_snr_db": 28.497185185185185,
+     "mean_snr_linear_db": 31.83061804783027,
+     "min_at_s": 28.7,
+     "first_snr": 28.446000000000005,
+     "last_snr": 27.106
+    }
+   },
+   "longest_pts": 843,
+   "window_rows": 208600,
+   "window_s": 104.3,
+   "coverage_tti": 338600,
+   "total_rows": 458600
+  },
+  "pair_13": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_13_r0.txt",
+     "points": 535,
+     "motion_s": 53.5,
+     "rows": 412800,
+     "min_snr": 7.800999999999995,
+     "max_snr": 30.46,
+     "mean_snr_db": 23.360900934579437,
+     "mean_snr_linear_db": 25.86656898378617,
+     "min_at_s": 32.9,
+     "first_snr": 28.707,
+     "last_snr": 18.305
+    },
+    "r1": {
+     "file": "channel_gt_pair_13_r1.txt",
+     "points": 507,
+     "motion_s": 50.7,
+     "rows": 412800,
+     "min_snr": 0.12299999999999756,
+     "max_snr": 29.574999999999996,
+     "mean_snr_db": 18.87515187376726,
+     "mean_snr_linear_db": 23.87966016892015,
+     "min_at_s": 40.300000000000004,
+     "first_snr": 28.707,
+     "last_snr": 18.305
+    },
+    "r2": {
+     "file": "channel_gt_pair_13_r2.txt",
+     "points": 614,
+     "motion_s": 61.4,
+     "rows": 412800,
+     "min_snr": 5.949999999999996,
+     "max_snr": 29.881999999999998,
+     "mean_snr_db": 23.69288599348534,
+     "mean_snr_linear_db": 25.917613942359843,
+     "min_at_s": 42.300000000000004,
+     "first_snr": 28.707,
+     "last_snr": 18.305
+    }
+   },
+   "longest_pts": 614,
+   "window_rows": 162800,
+   "window_s": 81.4,
+   "coverage_tti": 292800,
+   "total_rows": 412800
+  },
+  "pair_14": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_14_r0.txt",
+     "points": 555,
+     "motion_s": 55.5,
+     "rows": 440200,
+     "min_snr": 10.625999999999998,
+     "max_snr": 32.797000000000004,
+     "mean_snr_db": 24.164129729729723,
+     "mean_snr_linear_db": 27.15983380687981,
+     "min_at_s": 17.3,
+     "first_snr": 19.259999999999998,
+     "last_snr": 29.437000000000005
+    },
+    "r1": {
+     "file": "channel_gt_pair_14_r1.txt",
+     "points": 661,
+     "motion_s": 66.1,
+     "rows": 440200,
+     "min_snr": 10.612999999999992,
+     "max_snr": 34.400999999999996,
+     "mean_snr_db": 26.597276853252648,
+     "mean_snr_linear_db": 30.037240093427386,
+     "min_at_s": 16.8,
+     "first_snr": 19.259999999999998,
+     "last_snr": 29.437000000000005
+    },
+    "r2": {
+     "file": "channel_gt_pair_14_r2.txt",
+     "points": 647,
+     "motion_s": 64.7,
+     "rows": 440200,
+     "min_snr": 7.776000000000003,
+     "max_snr": 32.800000000000004,
+     "mean_snr_db": 23.241993817619782,
+     "mean_snr_linear_db": 26.527978100804166,
+     "min_at_s": 26.1,
+     "first_snr": 19.259999999999998,
+     "last_snr": 29.437000000000005
+    },
+    "r3": {
+     "file": "channel_gt_pair_14_r3.txt",
+     "points": 641,
+     "motion_s": 64.1,
+     "rows": 440200,
+     "min_snr": 0.8549999999999969,
+     "max_snr": 32.797000000000004,
+     "mean_snr_db": 24.33996099843994,
+     "mean_snr_linear_db": 27.601569375686047,
+     "min_at_s": 11.5,
+     "first_snr": 19.259999999999998,
+     "last_snr": 29.437000000000005
+    },
+    "r4": {
+     "file": "channel_gt_pair_14_r4.txt",
+     "points": 751,
+     "motion_s": 75.10000000000001,
+     "rows": 440200,
+     "min_snr": 9.692,
+     "max_snr": 34.239999999999995,
+     "mean_snr_db": 25.720085219707055,
+     "mean_snr_linear_db": 29.514509559629754,
+     "min_at_s": 25.400000000000002,
+     "first_snr": 19.259999999999998,
+     "last_snr": 29.437000000000005
+    }
+   },
+   "longest_pts": 751,
+   "window_rows": 190200,
+   "window_s": 95.10000000000001,
+   "coverage_tti": 320200,
+   "total_rows": 440200
+  },
+  "pair_15": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_15_r0.txt",
+     "points": 1178,
+     "motion_s": 117.8,
+     "rows": 540400,
+     "min_snr": 20.225999999999992,
+     "max_snr": 38.0,
+     "mean_snr_db": 31.583632427843803,
+     "mean_snr_linear_db": 33.75994788153567,
+     "min_at_s": 61.1,
+     "first_snr": 38.0,
+     "last_snr": 30.365999999999993
+    },
+    "r1": {
+     "file": "channel_gt_pair_15_r1.txt",
+     "points": 1252,
+     "motion_s": 125.2,
+     "rows": 540400,
+     "min_snr": 22.945,
+     "max_snr": 38.0,
+     "mean_snr_db": 32.67355591054313,
+     "mean_snr_linear_db": 34.479739437905465,
+     "min_at_s": 112.8,
+     "first_snr": 38.0,
+     "last_snr": 30.365999999999993
+    }
+   },
+   "longest_pts": 1252,
+   "window_rows": 290400,
+   "window_s": 145.20000000000002,
+   "coverage_tti": 420400,
+   "total_rows": 540400
+  },
+  "pair_26": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_26_r0.txt",
+     "points": 701,
+     "motion_s": 70.10000000000001,
+     "rows": 474800,
+     "min_snr": 29.234,
+     "max_snr": 38.0,
+     "mean_snr_db": 35.41131954350927,
+     "mean_snr_linear_db": 36.27467104709195,
+     "min_at_s": 2.0,
+     "first_snr": 29.555,
+     "last_snr": 38.0
+    },
+    "r1": {
+     "file": "channel_gt_pair_26_r1.txt",
+     "points": 721,
+     "motion_s": 72.10000000000001,
+     "rows": 474800,
+     "min_snr": 29.234,
+     "max_snr": 38.0,
+     "mean_snr_db": 35.49769209431345,
+     "mean_snr_linear_db": 36.3436565015522,
+     "min_at_s": 2.0,
+     "first_snr": 29.555,
+     "last_snr": 38.0
+    },
+    "r2": {
+     "file": "channel_gt_pair_26_r2.txt",
+     "points": 900,
+     "motion_s": 90.0,
+     "rows": 474800,
+     "min_snr": 22.851999999999997,
+     "max_snr": 38.0,
+     "mean_snr_db": 35.39612888888888,
+     "mean_snr_linear_db": 36.41034321961507,
+     "min_at_s": 5.8,
+     "first_snr": 29.555,
+     "last_snr": 38.0
+    },
+    "r3": {
+     "file": "channel_gt_pair_26_r3.txt",
+     "points": 924,
+     "motion_s": 92.4,
+     "rows": 474800,
+     "min_snr": 22.851999999999997,
+     "max_snr": 38.0,
+     "mean_snr_db": 35.46376190476191,
+     "mean_snr_linear_db": 36.45991860358301,
+     "min_at_s": 5.8,
+     "first_snr": 29.555,
+     "last_snr": 38.0
+    }
+   },
+   "longest_pts": 924,
+   "window_rows": 224800,
+   "window_s": 112.4,
+   "coverage_tti": 354800,
+   "total_rows": 474800
+  },
+  "pair_17": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_17_r0.txt",
+     "points": 780,
+     "motion_s": 78.0,
+     "rows": 506200,
+     "min_snr": 10.576999999999991,
+     "max_snr": 38.0,
+     "mean_snr_db": 29.78737051282051,
+     "mean_snr_linear_db": 34.65159660531434,
+     "min_at_s": 24.2,
+     "first_snr": 14.294000000000004,
+     "last_snr": 38.0
+    },
+    "r1": {
+     "file": "channel_gt_pair_17_r1.txt",
+     "points": 829,
+     "motion_s": 82.9,
+     "rows": 506200,
+     "min_snr": 9.527999999999999,
+     "max_snr": 38.0,
+     "mean_snr_db": 29.0832738238842,
+     "mean_snr_linear_db": 34.44017075503437,
+     "min_at_s": 23.5,
+     "first_snr": 14.294000000000004,
+     "last_snr": 38.0
+    },
+    "r2": {
+     "file": "channel_gt_pair_17_r2.txt",
+     "points": 947,
+     "motion_s": 94.7,
+     "rows": 506200,
+     "min_snr": -0.09899999999999665,
+     "max_snr": 38.0,
+     "mean_snr_db": 28.960968321013727,
+     "mean_snr_linear_db": 34.08292431249039,
+     "min_at_s": 16.9,
+     "first_snr": 14.294000000000004,
+     "last_snr": 38.0
+    },
+    "r3": {
+     "file": "channel_gt_pair_17_r3.txt",
+     "points": 1028,
+     "motion_s": 102.8,
+     "rows": 506200,
+     "min_snr": 11.651999999999994,
+     "max_snr": 38.0,
+     "mean_snr_db": 30.91228696498054,
+     "mean_snr_linear_db": 34.96922741346329,
+     "min_at_s": 23.6,
+     "first_snr": 14.294000000000004,
+     "last_snr": 38.0
+    },
+    "r4": {
+     "file": "channel_gt_pair_17_r4.txt",
+     "points": 1057,
+     "motion_s": 105.7,
+     "rows": 506200,
+     "min_snr": 10.321000000000005,
+     "max_snr": 38.0,
+     "mean_snr_db": 30.24661494796594,
+     "mean_snr_linear_db": 34.85951744553691,
+     "min_at_s": 23.1,
+     "first_snr": 14.294000000000004,
+     "last_snr": 38.0
+    },
+    "r5": {
+     "file": "channel_gt_pair_17_r5.txt",
+     "points": 1081,
+     "motion_s": 108.10000000000001,
+     "rows": 506200,
+     "min_snr": 10.803999999999995,
+     "max_snr": 38.0,
+     "mean_snr_db": 28.472178538390377,
+     "mean_snr_linear_db": 33.49209794005362,
+     "min_at_s": 3.8000000000000003,
+     "first_snr": 14.294000000000004,
+     "last_snr": 38.0
+    }
+   },
+   "longest_pts": 1081,
+   "window_rows": 256200,
+   "window_s": 128.1,
+   "coverage_tti": 386200,
+   "total_rows": 506200
+  },
+  "pair_27": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_27_r0.txt",
+     "points": 1001,
+     "motion_s": 100.10000000000001,
+     "rows": 507600,
+     "min_snr": 20.190000000000005,
+     "max_snr": 38.0,
+     "mean_snr_db": 33.109375624375616,
+     "mean_snr_linear_db": 34.901887612668496,
+     "min_at_s": 67.6,
+     "first_snr": 38.0,
+     "last_snr": 28.012999999999998
+    },
+    "r1": {
+     "file": "channel_gt_pair_27_r1.txt",
+     "points": 1088,
+     "motion_s": 108.8,
+     "rows": 507600,
+     "min_snr": 26.258999999999993,
+     "max_snr": 38.0,
+     "mean_snr_db": 34.433328124999996,
+     "mean_snr_linear_db": 35.56906544149256,
+     "min_at_s": 84.3,
+     "first_snr": 38.0,
+     "last_snr": 28.012999999999998
+    }
+   },
+   "longest_pts": 1088,
+   "window_rows": 257600,
+   "window_s": 128.8,
+   "coverage_tti": 387600,
+   "total_rows": 507600
+  },
+  "pair_28": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_28_r0.txt",
+     "points": 1045,
+     "motion_s": 104.5,
+     "rows": 559200,
+     "min_snr": -7.422000000000004,
+     "max_snr": 33.401,
+     "mean_snr_db": 23.239581818181815,
+     "mean_snr_linear_db": 27.743720753842357,
+     "min_at_s": 9.0,
+     "first_snr": 12.701,
+     "last_snr": 15.905999999999999
+    },
+    "r1": {
+     "file": "channel_gt_pair_28_r1.txt",
+     "points": 1053,
+     "motion_s": 105.3,
+     "rows": 559200,
+     "min_snr": 2.827999999999996,
+     "max_snr": 33.344,
+     "mean_snr_db": 22.544762583095913,
+     "mean_snr_linear_db": 27.366800627543306,
+     "min_at_s": 10.6,
+     "first_snr": 12.701,
+     "last_snr": 15.905999999999999
+    },
+    "r2": {
+     "file": "channel_gt_pair_28_r2.txt",
+     "points": 1063,
+     "motion_s": 106.3,
+     "rows": 559200,
+     "min_snr": -0.10700000000000642,
+     "max_snr": 33.57,
+     "mean_snr_db": 23.392711194731888,
+     "mean_snr_linear_db": 27.895668632958568,
+     "min_at_s": 26.1,
+     "first_snr": 12.701,
+     "last_snr": 15.905999999999999
+    },
+    "r3": {
+     "file": "channel_gt_pair_28_r3.txt",
+     "points": 1143,
+     "motion_s": 114.3,
+     "rows": 559200,
+     "min_snr": 3.204999999999991,
+     "max_snr": 33.49699999999999,
+     "mean_snr_db": 22.118216972878386,
+     "mean_snr_linear_db": 26.943866380082603,
+     "min_at_s": 9.6,
+     "first_snr": 12.701,
+     "last_snr": 15.905999999999999
+    },
+    "r4": {
+     "file": "channel_gt_pair_28_r4.txt",
+     "points": 1245,
+     "motion_s": 124.5,
+     "rows": 559200,
+     "min_snr": -7.422000000000004,
+     "max_snr": 34.314,
+     "mean_snr_db": 25.027861044176706,
+     "mean_snr_linear_db": 29.232829271112045,
+     "min_at_s": 9.0,
+     "first_snr": 12.701,
+     "last_snr": 15.905999999999999
+    },
+    "r5": {
+     "file": "channel_gt_pair_28_r5.txt",
+     "points": 1251,
+     "motion_s": 125.10000000000001,
+     "rows": 559200,
+     "min_snr": 2.827999999999996,
+     "max_snr": 34.333999999999996,
+     "mean_snr_db": 24.32110151878497,
+     "mean_snr_linear_db": 28.983627764761913,
+     "min_at_s": 10.6,
+     "first_snr": 12.701,
+     "last_snr": 15.905999999999999
+    },
+    "r6": {
+     "file": "channel_gt_pair_28_r6.txt",
+     "points": 1286,
+     "motion_s": 128.6,
+     "rows": 559200,
+     "min_snr": -0.10000000000000142,
+     "max_snr": 34.324999999999996,
+     "mean_snr_db": 25.065883359253494,
+     "mean_snr_linear_db": 29.27214998903768,
+     "min_at_s": 26.7,
+     "first_snr": 12.701,
+     "last_snr": 15.905999999999999
+    },
+    "r7": {
+     "file": "channel_gt_pair_28_r7.txt",
+     "points": 1346,
+     "motion_s": 134.6,
+     "rows": 559200,
+     "min_snr": 2.827999999999996,
+     "max_snr": 34.87,
+     "mean_snr_db": 23.87974888558692,
+     "mean_snr_linear_db": 28.67492805254612,
+     "min_at_s": 10.6,
+     "first_snr": 12.701,
+     "last_snr": 15.905999999999999
+    }
+   },
+   "longest_pts": 1346,
+   "window_rows": 309200,
+   "window_s": 154.6,
+   "coverage_tti": 439200,
+   "total_rows": 559200
+  },
+  "pair_20": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_20_r0.txt",
+     "points": 534,
+     "motion_s": 53.4,
+     "rows": 411400,
+     "min_snr": 18.338,
+     "max_snr": 38.0,
+     "mean_snr_db": 30.893872659176026,
+     "mean_snr_linear_db": 32.3367978912224,
+     "min_at_s": 21.6,
+     "first_snr": 30.993000000000002,
+     "last_snr": 37.498999999999995
+    },
+    "r1": {
+     "file": "channel_gt_pair_20_r1.txt",
+     "points": 588,
+     "motion_s": 58.800000000000004,
+     "rows": 411400,
+     "min_snr": 28.33299999999999,
+     "max_snr": 38.0,
+     "mean_snr_db": 33.4094574829932,
+     "mean_snr_linear_db": 34.23102594575202,
+     "min_at_s": 5.7,
+     "first_snr": 30.993000000000002,
+     "last_snr": 37.498999999999995
+    },
+    "r2": {
+     "file": "channel_gt_pair_20_r2.txt",
+     "points": 607,
+     "motion_s": 60.7,
+     "rows": 411400,
+     "min_snr": 27.490000000000002,
+     "max_snr": 38.0,
+     "mean_snr_db": 33.72803459637562,
+     "mean_snr_linear_db": 34.604695020146124,
+     "min_at_s": 11.700000000000001,
+     "first_snr": 30.993000000000002,
+     "last_snr": 37.498999999999995
+    }
+   },
+   "longest_pts": 607,
+   "window_rows": 161400,
+   "window_s": 80.7,
+   "coverage_tti": 291400,
+   "total_rows": 411400
+  },
+  "pair_29": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_29_r0.txt",
+     "points": 538,
+     "motion_s": 53.800000000000004,
+     "rows": 451400,
+     "min_snr": 9.732999999999997,
+     "max_snr": 36.056,
+     "mean_snr_db": 25.064355018587356,
+     "mean_snr_linear_db": 29.5191715167674,
+     "min_at_s": 20.8,
+     "first_snr": 18.479999999999997,
+     "last_snr": 34.997
+    },
+    "r1": {
+     "file": "channel_gt_pair_29_r1.txt",
+     "points": 595,
+     "motion_s": 59.5,
+     "rows": 451400,
+     "min_snr": 9.877999999999993,
+     "max_snr": 36.092,
+     "mean_snr_db": 23.771403361344532,
+     "mean_snr_linear_db": 29.134461966005297,
+     "min_at_s": 26.1,
+     "first_snr": 18.479999999999997,
+     "last_snr": 34.997
+    },
+    "r2": {
+     "file": "channel_gt_pair_29_r2.txt",
+     "points": 601,
+     "motion_s": 60.1,
+     "rows": 451400,
+     "min_snr": 10.678999999999995,
+     "max_snr": 37.769999999999996,
+     "mean_snr_db": 27.2834309484193,
+     "mean_snr_linear_db": 32.56631073314289,
+     "min_at_s": 23.2,
+     "first_snr": 18.479999999999997,
+     "last_snr": 34.997
+    },
+    "r3": {
+     "file": "channel_gt_pair_29_r3.txt",
+     "points": 689,
+     "motion_s": 68.9,
+     "rows": 451400,
+     "min_snr": -0.1010000000000062,
+     "max_snr": 36.094,
+     "mean_snr_db": 24.22251959361393,
+     "mean_snr_linear_db": 29.237054419596554,
+     "min_at_s": 19.1,
+     "first_snr": 18.479999999999997,
+     "last_snr": 34.997
+    },
+    "r4": {
+     "file": "channel_gt_pair_29_r4.txt",
+     "points": 756,
+     "motion_s": 75.60000000000001,
+     "rows": 451400,
+     "min_snr": 9.732999999999997,
+     "max_snr": 34.997,
+     "mean_snr_db": 25.889292328042323,
+     "mean_snr_linear_db": 29.373016840494266,
+     "min_at_s": 20.8,
+     "first_snr": 18.479999999999997,
+     "last_snr": 34.997
+    },
+    "r5": {
+     "file": "channel_gt_pair_29_r5.txt",
+     "points": 807,
+     "motion_s": 80.7,
+     "rows": 451400,
+     "min_snr": 10.318999999999996,
+     "max_snr": 34.997,
+     "mean_snr_db": 24.9915229244114,
+     "mean_snr_linear_db": 29.10526005365835,
+     "min_at_s": 1.3,
+     "first_snr": 18.479999999999997,
+     "last_snr": 34.997
+    }
+   },
+   "longest_pts": 807,
+   "window_rows": 201400,
+   "window_s": 100.7,
+   "coverage_tti": 331400,
+   "total_rows": 451400
+  },
+  "pair_30": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_30_r0.txt",
+     "points": 714,
+     "motion_s": 71.4,
+     "rows": 450800,
+     "min_snr": 12.735999999999997,
+     "max_snr": 37.492999999999995,
+     "mean_snr_db": 27.883100840336134,
+     "mean_snr_linear_db": 31.844857840947256,
+     "min_at_s": 33.8,
+     "first_snr": 28.415,
+     "last_snr": 34.977
+    },
+    "r1": {
+     "file": "channel_gt_pair_30_r1.txt",
+     "points": 655,
+     "motion_s": 65.5,
+     "rows": 450800,
+     "min_snr": 9.916000000000004,
+     "max_snr": 37.597,
+     "mean_snr_db": 26.835137404580152,
+     "mean_snr_linear_db": 31.89859369906123,
+     "min_at_s": 27.7,
+     "first_snr": 28.415,
+     "last_snr": 34.977
+    },
+    "r2": {
+     "file": "channel_gt_pair_30_r2.txt",
+     "points": 673,
+     "motion_s": 67.3,
+     "rows": 450800,
+     "min_snr": 11.750999999999998,
+     "max_snr": 36.934,
+     "mean_snr_db": 26.06233283803863,
+     "mean_snr_linear_db": 30.578317305534238,
+     "min_at_s": 31.0,
+     "first_snr": 28.415,
+     "last_snr": 34.977
+    },
+    "r3": {
+     "file": "channel_gt_pair_30_r3.txt",
+     "points": 759,
+     "motion_s": 75.9,
+     "rows": 450800,
+     "min_snr": 12.475999999999992,
+     "max_snr": 36.936,
+     "mean_snr_db": 27.04102635046113,
+     "mean_snr_linear_db": 30.57296050729096,
+     "min_at_s": 40.6,
+     "first_snr": 28.415,
+     "last_snr": 34.977
+    },
+    "r4": {
+     "file": "channel_gt_pair_30_r4.txt",
+     "points": 794,
+     "motion_s": 79.4,
+     "rows": 450800,
+     "min_snr": 8.380999999999993,
+     "max_snr": 36.989999999999995,
+     "mean_snr_db": 24.07195214105793,
+     "mean_snr_linear_db": 29.940706968499995,
+     "min_at_s": 40.7,
+     "first_snr": 28.415,
+     "last_snr": 34.977
+    },
+    "r5": {
+     "file": "channel_gt_pair_30_r5.txt",
+     "points": 804,
+     "motion_s": 80.4,
+     "rows": 450800,
+     "min_snr": 8.380999999999993,
+     "max_snr": 37.555,
+     "mean_snr_db": 24.860949004975126,
+     "mean_snr_linear_db": 31.206275006857904,
+     "min_at_s": 40.7,
+     "first_snr": 28.415,
+     "last_snr": 34.977
+    }
+   },
+   "longest_pts": 804,
+   "window_rows": 200800,
+   "window_s": 100.4,
+   "coverage_tti": 330800,
+   "total_rows": 450800
+  },
+  "pair_31": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_31_r0.txt",
+     "points": 605,
+     "motion_s": 60.5,
+     "rows": 445000,
+     "min_snr": 0.09599999999999653,
+     "max_snr": 34.714,
+     "mean_snr_db": 25.14437024793388,
+     "mean_snr_linear_db": 29.029862419881493,
+     "min_at_s": 10.5,
+     "first_snr": 10.966000000000001,
+     "last_snr": 26.522
+    },
+    "r1": {
+     "file": "channel_gt_pair_31_r1.txt",
+     "points": 536,
+     "motion_s": 53.6,
+     "rows": 445000,
+     "min_snr": 8.934000000000005,
+     "max_snr": 34.711999999999996,
+     "mean_snr_db": 24.05524067164179,
+     "mean_snr_linear_db": 28.617559144426462,
+     "min_at_s": 20.2,
+     "first_snr": 10.966000000000001,
+     "last_snr": 26.522
+    },
+    "r2": {
+     "file": "channel_gt_pair_31_r2.txt",
+     "points": 620,
+     "motion_s": 62.0,
+     "rows": 445000,
+     "min_snr": 5.604999999999997,
+     "max_snr": 34.669999999999995,
+     "mean_snr_db": 22.924372580645155,
+     "mean_snr_linear_db": 27.990117078229744,
+     "min_at_s": 0.2,
+     "first_snr": 10.966000000000001,
+     "last_snr": 26.522
+    },
+    "r3": {
+     "file": "channel_gt_pair_31_r3.txt",
+     "points": 691,
+     "motion_s": 69.10000000000001,
+     "rows": 445000,
+     "min_snr": 10.728000000000002,
+     "max_snr": 34.361999999999995,
+     "mean_snr_db": 24.94135600578871,
+     "mean_snr_linear_db": 28.60783356690474,
+     "min_at_s": 20.7,
+     "first_snr": 10.966000000000001,
+     "last_snr": 26.522
+    },
+    "r4": {
+     "file": "channel_gt_pair_31_r4.txt",
+     "points": 685,
+     "motion_s": 68.5,
+     "rows": 445000,
+     "min_snr": 10.422000000000004,
+     "max_snr": 37.480999999999995,
+     "mean_snr_db": 27.013167883211676,
+     "mean_snr_linear_db": 32.02420133597019,
+     "min_at_s": 21.0,
+     "first_snr": 10.966000000000001,
+     "last_snr": 26.522
+    },
+    "r5": {
+     "file": "channel_gt_pair_31_r5.txt",
+     "points": 724,
+     "motion_s": 72.4,
+     "rows": 445000,
+     "min_snr": 0.09599999999999653,
+     "max_snr": 34.35,
+     "mean_snr_db": 25.540997237569062,
+     "mean_snr_linear_db": 29.026453090202192,
+     "min_at_s": 10.4,
+     "first_snr": 10.966000000000001,
+     "last_snr": 26.522
+    },
+    "r6": {
+     "file": "channel_gt_pair_31_r6.txt",
+     "points": 753,
+     "motion_s": 75.3,
+     "rows": 445000,
+     "min_snr": 5.604999999999997,
+     "max_snr": 37.803,
+     "mean_snr_db": 25.767082337317394,
+     "mean_snr_linear_db": 31.57274358017836,
+     "min_at_s": 0.2,
+     "first_snr": 10.966000000000001,
+     "last_snr": 26.522
+    },
+    "r7": {
+     "file": "channel_gt_pair_31_r7.txt",
+     "points": 766,
+     "motion_s": 76.60000000000001,
+     "rows": 445000,
+     "min_snr": 0.09599999999999653,
+     "max_snr": 37.925999999999995,
+     "mean_snr_db": 27.701868146214096,
+     "mean_snr_linear_db": 31.953376162683668,
+     "min_at_s": 10.4,
+     "first_snr": 10.966000000000001,
+     "last_snr": 26.522
+    },
+    "r8": {
+     "file": "channel_gt_pair_31_r8.txt",
+     "points": 775,
+     "motion_s": 77.5,
+     "rows": 445000,
+     "min_snr": 5.604999999999997,
+     "max_snr": 34.619,
+     "mean_snr_db": 23.775051612903223,
+     "mean_snr_linear_db": 28.106130030949245,
+     "min_at_s": 0.2,
+     "first_snr": 10.966000000000001,
+     "last_snr": 26.522
+    }
+   },
+   "longest_pts": 775,
+   "window_rows": 195000,
+   "window_s": 97.5,
+   "coverage_tti": 325000,
+   "total_rows": 445000
+  },
+  "pair_32": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_32_r0.txt",
+     "points": 523,
+     "motion_s": 52.300000000000004,
+     "rows": 430600,
+     "min_snr": 7.035000000000004,
+     "max_snr": 28.363999999999997,
+     "mean_snr_db": 19.919862332695985,
+     "mean_snr_linear_db": 22.859985531852747,
+     "min_at_s": 28.8,
+     "first_snr": 15.305,
+     "last_snr": 22.311
+    },
+    "r1": {
+     "file": "channel_gt_pair_32_r1.txt",
+     "points": 703,
+     "motion_s": 70.3,
+     "rows": 430600,
+     "min_snr": 0.34599999999999653,
+     "max_snr": 30.225999999999992,
+     "mean_snr_db": 19.486660028449503,
+     "mean_snr_linear_db": 24.17177703616943,
+     "min_at_s": 20.6,
+     "first_snr": 15.305,
+     "last_snr": 22.311
+    }
+   },
+   "longest_pts": 703,
+   "window_rows": 180600,
+   "window_s": 90.3,
+   "coverage_tti": 310600,
+   "total_rows": 430600
+  },
+  "pair_33": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_33_r0.txt",
+     "points": 837,
+     "motion_s": 83.7,
+     "rows": 533600,
+     "min_snr": 2.124999999999993,
+     "max_snr": 38.0,
+     "mean_snr_db": 33.26423297491039,
+     "mean_snr_linear_db": 35.81151989324673,
+     "min_at_s": 0.6,
+     "first_snr": 10.482999999999997,
+     "last_snr": 38.0
+    },
+    "r1": {
+     "file": "channel_gt_pair_33_r1.txt",
+     "points": 1055,
+     "motion_s": 105.5,
+     "rows": 533600,
+     "min_snr": 2.124999999999993,
+     "max_snr": 38.0,
+     "mean_snr_db": 33.59927772511848,
+     "mean_snr_linear_db": 35.95479618616074,
+     "min_at_s": 0.6,
+     "first_snr": 10.482999999999997,
+     "last_snr": 38.0
+    },
+    "r2": {
+     "file": "channel_gt_pair_33_r2.txt",
+     "points": 1218,
+     "motion_s": 121.8,
+     "rows": 533600,
+     "min_snr": 1.4400000000000048,
+     "max_snr": 38.0,
+     "mean_snr_db": 27.116621510673234,
+     "mean_snr_linear_db": 34.13689702222029,
+     "min_at_s": 14.0,
+     "first_snr": 10.482999999999997,
+     "last_snr": 38.0
+    }
+   },
+   "longest_pts": 1218,
+   "window_rows": 283600,
+   "window_s": 141.8,
+   "coverage_tti": 413600,
+   "total_rows": 533600
+  },
+  "pair_34": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_34_r0.txt",
+     "points": 1219,
+     "motion_s": 121.9,
+     "rows": 550200,
+     "min_snr": 14.768999999999998,
+     "max_snr": 38.0,
+     "mean_snr_db": 31.33971287940935,
+     "mean_snr_linear_db": 34.31321198530813,
+     "min_at_s": 114.7,
+     "first_snr": 38.0,
+     "last_snr": 16.799
+    },
+    "r1": {
+     "file": "channel_gt_pair_34_r1.txt",
+     "points": 1301,
+     "motion_s": 130.1,
+     "rows": 550200,
+     "min_snr": 14.758999999999993,
+     "max_snr": 38.0,
+     "mean_snr_db": 32.58338893159109,
+     "mean_snr_linear_db": 34.995457634380564,
+     "min_at_s": 122.9,
+     "first_snr": 38.0,
+     "last_snr": 16.799
+    }
+   },
+   "longest_pts": 1301,
+   "window_rows": 300200,
+   "window_s": 150.1,
+   "coverage_tti": 430200,
+   "total_rows": 550200
+  },
+  "pair_35": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_35_r0.txt",
+     "points": 486,
+     "motion_s": 48.6,
+     "rows": 390200,
+     "min_snr": 19.808,
+     "max_snr": 38.0,
+     "mean_snr_db": 32.731989711934155,
+     "mean_snr_linear_db": 34.05895322239442,
+     "min_at_s": 0.1,
+     "first_snr": 19.842999999999996,
+     "last_snr": 34.525999999999996
+    },
+    "r1": {
+     "file": "channel_gt_pair_35_r1.txt",
+     "points": 501,
+     "motion_s": 50.1,
+     "rows": 390200,
+     "min_snr": 19.476999999999997,
+     "max_snr": 37.949,
+     "mean_snr_db": 31.78698203592814,
+     "mean_snr_linear_db": 33.23978407936191,
+     "min_at_s": 14.8,
+     "first_snr": 19.842999999999996,
+     "last_snr": 34.525999999999996
+    }
+   },
+   "longest_pts": 501,
+   "window_rows": 140200,
+   "window_s": 70.10000000000001,
+   "coverage_tti": 270200,
+   "total_rows": 390200
+  },
+  "pair_36": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_36_r0.txt",
+     "points": 447,
+     "motion_s": 44.7,
+     "rows": 415600,
+     "min_snr": 6.190999999999995,
+     "max_snr": 30.764999999999993,
+     "mean_snr_db": 22.229982102908277,
+     "mean_snr_linear_db": 25.204315085460514,
+     "min_at_s": 15.700000000000001,
+     "first_snr": 28.437999999999995,
+     "last_snr": 29.005999999999993
+    },
+    "r1": {
+     "file": "channel_gt_pair_36_r1.txt",
+     "points": 628,
+     "motion_s": 62.800000000000004,
+     "rows": 415600,
+     "min_snr": -0.20400000000000063,
+     "max_snr": 29.732999999999997,
+     "mean_snr_db": 20.807084394904457,
+     "mean_snr_linear_db": 25.31543860113786,
+     "min_at_s": 9.1,
+     "first_snr": 28.437999999999995,
+     "last_snr": 29.005999999999993
+    }
+   },
+   "longest_pts": 628,
+   "window_rows": 165600,
+   "window_s": 82.8,
+   "coverage_tti": 295600,
+   "total_rows": 415600
+  },
+  "pair_37": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_37_r0.txt",
+     "points": 503,
+     "motion_s": 50.300000000000004,
+     "rows": 428600,
+     "min_snr": 20.106999999999992,
+     "max_snr": 33.519999999999996,
+     "mean_snr_db": 29.41070974155069,
+     "mean_snr_linear_db": 30.009521896074762,
+     "min_at_s": 14.700000000000001,
+     "first_snr": 23.976999999999997,
+     "last_snr": 29.023999999999994
+    },
+    "r1": {
+     "file": "channel_gt_pair_37_r1.txt",
+     "points": 693,
+     "motion_s": 69.3,
+     "rows": 428600,
+     "min_snr": 21.205999999999996,
+     "max_snr": 35.006,
+     "mean_snr_db": 30.824826839826834,
+     "mean_snr_linear_db": 31.248546890715758,
+     "min_at_s": 7.1000000000000005,
+     "first_snr": 23.976999999999997,
+     "last_snr": 29.023999999999994
+    }
+   },
+   "longest_pts": 693,
+   "window_rows": 178600,
+   "window_s": 89.3,
+   "coverage_tti": 308600,
+   "total_rows": 428600
+  },
+  "pair_38": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_38_r0.txt",
+     "points": 569,
+     "motion_s": 56.9,
+     "rows": 441400,
+     "min_snr": 16.282000000000004,
+     "max_snr": 34.196,
+     "mean_snr_db": 28.582838312829526,
+     "mean_snr_linear_db": 30.3409978850484,
+     "min_at_s": 3.5,
+     "first_snr": 27.147,
+     "last_snr": 33.312000000000005
+    },
+    "r1": {
+     "file": "channel_gt_pair_38_r1.txt",
+     "points": 757,
+     "motion_s": 75.7,
+     "rows": 441400,
+     "min_snr": 16.282000000000004,
+     "max_snr": 35.006,
+     "mean_snr_db": 28.61425495376486,
+     "mean_snr_linear_db": 30.095314211389077,
+     "min_at_s": 3.5,
+     "first_snr": 27.147,
+     "last_snr": 33.312000000000005
+    }
+   },
+   "longest_pts": 757,
+   "window_rows": 191400,
+   "window_s": 95.7,
+   "coverage_tti": 321400,
+   "total_rows": 441400
+  },
+  "pair_39": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_39_r0.txt",
+     "points": 708,
+     "motion_s": 70.8,
+     "rows": 489000,
+     "min_snr": -2.058,
+     "max_snr": 33.521,
+     "mean_snr_db": 27.844459039548017,
+     "mean_snr_linear_db": 29.182822557116644,
+     "min_at_s": 0.7000000000000001,
+     "first_snr": 1.7629999999999981,
+     "last_snr": 27.305
+    },
+    "r1": {
+     "file": "channel_gt_pair_39_r1.txt",
+     "points": 794,
+     "motion_s": 79.4,
+     "rows": 489000,
+     "min_snr": 1.7629999999999981,
+     "max_snr": 33.412,
+     "mean_snr_db": 23.901953400503775,
+     "mean_snr_linear_db": 27.894953400862676,
+     "min_at_s": 0.0,
+     "first_snr": 1.7629999999999981,
+     "last_snr": 27.305
+    },
+    "r2": {
+     "file": "channel_gt_pair_39_r2.txt",
+     "points": 918,
+     "motion_s": 91.8,
+     "rows": 489000,
+     "min_snr": -2.058,
+     "max_snr": 34.314,
+     "mean_snr_db": 29.182310457516337,
+     "mean_snr_linear_db": 30.405059321015525,
+     "min_at_s": 0.7000000000000001,
+     "first_snr": 1.7629999999999981,
+     "last_snr": 27.305
+    },
+    "r3": {
+     "file": "channel_gt_pair_39_r3.txt",
+     "points": 918,
+     "motion_s": 91.8,
+     "rows": 489000,
+     "min_snr": 1.7629999999999981,
+     "max_snr": 33.306000000000004,
+     "mean_snr_db": 23.04242374727669,
+     "mean_snr_linear_db": 27.30275669469747,
+     "min_at_s": 0.0,
+     "first_snr": 1.7629999999999981,
+     "last_snr": 27.305
+    },
+    "r4": {
+     "file": "channel_gt_pair_39_r4.txt",
+     "points": 995,
+     "motion_s": 99.5,
+     "rows": 489000,
+     "min_snr": 1.7629999999999981,
+     "max_snr": 34.397,
+     "mean_snr_db": 25.853260301507536,
+     "mean_snr_linear_db": 29.593342860120234,
+     "min_at_s": 0.0,
+     "first_snr": 1.7629999999999981,
+     "last_snr": 27.305
+    }
+   },
+   "longest_pts": 995,
+   "window_rows": 239000,
+   "window_s": 119.5,
+   "coverage_tti": 369000,
+   "total_rows": 489000
+  },
+  "pair_40": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_40_r0.txt",
+     "points": 428,
+     "motion_s": 42.800000000000004,
+     "rows": 412800,
+     "min_snr": 13.256999999999998,
+     "max_snr": 33.315999999999995,
+     "mean_snr_db": 25.639280373831774,
+     "mean_snr_linear_db": 28.015407171075136,
+     "min_at_s": 9.8,
+     "first_snr": 21.859,
+     "last_snr": 29.269
+    },
+    "r1": {
+     "file": "channel_gt_pair_40_r1.txt",
+     "points": 614,
+     "motion_s": 61.4,
+     "rows": 412800,
+     "min_snr": 12.425000000000004,
+     "max_snr": 34.87,
+     "mean_snr_db": 28.416076547231267,
+     "mean_snr_linear_db": 30.502163243684095,
+     "min_at_s": 11.5,
+     "first_snr": 21.859,
+     "last_snr": 29.269
+    }
+   },
+   "longest_pts": 614,
+   "window_rows": 162800,
+   "window_s": 81.4,
+   "coverage_tti": 292800,
+   "total_rows": 412800
+  },
+  "pair_41": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_41_r0.txt",
+     "points": 704,
+     "motion_s": 70.4,
+     "rows": 450600,
+     "min_snr": 20.21699999999999,
+     "max_snr": 38.0,
+     "mean_snr_db": 33.38971590909091,
+     "mean_snr_linear_db": 35.215337181583244,
+     "min_at_s": 59.6,
+     "first_snr": 38.0,
+     "last_snr": 31.975
+    },
+    "r1": {
+     "file": "channel_gt_pair_41_r1.txt",
+     "points": 803,
+     "motion_s": 80.3,
+     "rows": 450600,
+     "min_snr": 29.747999999999998,
+     "max_snr": 38.0,
+     "mean_snr_db": 35.26795392278954,
+     "mean_snr_linear_db": 35.96908897406596,
+     "min_at_s": 74.4,
+     "first_snr": 38.0,
+     "last_snr": 31.975
+    }
+   },
+   "longest_pts": 803,
+   "window_rows": 200600,
+   "window_s": 100.3,
+   "coverage_tti": 330600,
+   "total_rows": 450600
+  },
+  "pair_42": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_42_r0.txt",
+     "points": 741,
+     "motion_s": 74.10000000000001,
+     "rows": 491000,
+     "min_snr": 12.704999999999991,
+     "max_snr": 38.0,
+     "mean_snr_db": 32.00476248313091,
+     "mean_snr_linear_db": 35.38833415329507,
+     "min_at_s": 11.5,
+     "first_snr": 19.564,
+     "last_snr": 38.0
+    },
+    "r1": {
+     "file": "channel_gt_pair_42_r1.txt",
+     "points": 1005,
+     "motion_s": 100.5,
+     "rows": 491000,
+     "min_snr": 12.427,
+     "max_snr": 38.0,
+     "mean_snr_db": 32.423286567164176,
+     "mean_snr_linear_db": 35.46371024360188,
+     "min_at_s": 17.6,
+     "first_snr": 19.564,
+     "last_snr": 38.0
+    }
+   },
+   "longest_pts": 1005,
+   "window_rows": 241000,
+   "window_s": 120.5,
+   "coverage_tti": 371000,
+   "total_rows": 491000
+  },
+  "pair_43": {
+   "routes": {
+    "r0": {
+     "file": "channel_gt_pair_43_r0.txt",
+     "points": 777,
+     "motion_s": 77.7,
+     "rows": 445400,
+     "min_snr": 25.365000000000002,
+     "max_snr": 38.0,
+     "mean_snr_db": 31.65999485199485,
+     "mean_snr_linear_db": 32.973395793796165,
+     "min_at_s": 0.4,
+     "first_snr": 25.547999999999995,
+     "last_snr": 37.524
+    },
+    "r1": {
+     "file": "channel_gt_pair_43_r1.txt",
+     "points": 771,
+     "motion_s": 77.10000000000001,
+     "rows": 445400,
+     "min_snr": 18.436,
+     "max_snr": 38.0,
+     "mean_snr_db": 30.08738651102464,
+     "mean_snr_linear_db": 31.434060423830587,
+     "min_at_s": 45.9,
+     "first_snr": 25.547999999999995,
+     "last_snr": 37.524
+    }
+   },
+   "longest_pts": 777,
+   "window_rows": 195400,
+   "window_s": 97.7,
+   "coverage_tti": 325400,
+   "total_rows": 445400
+  }
+ }
+}
